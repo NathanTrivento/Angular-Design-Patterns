@@ -1,14 +1,6 @@
-import { AppPage } from './app.po';
+import { expect, test } from '@playwright/test';
 
-describe('chap2 App', () => {
-  let page: AppPage;
-
-  beforeEach(() => {
-    page = new AppPage();
-  });
-
-  it('should display welcome message', () => {
-    page.navigateTo();
-    expect(page.getParagraphText()).toEqual('Welcome to app!');
-  });
+test('shows the welcome heading', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.getByRole('heading', { name: 'Welcome to app!' })).toBeVisible();
 });

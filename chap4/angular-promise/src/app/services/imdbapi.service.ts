@@ -65,7 +65,7 @@ export class IMDBAPIService {
   private promises:Promise<Movie[]>[] = [];
 
   /**
-   * Register one promess for field/value. Returns this
+   * Register one promise for field/value. Returns this
    * for chaining i.e.
    *
    *  byField(Y, X)

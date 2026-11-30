@@ -29,7 +29,7 @@ class Dog extends Mammal{
 }
 
 class SmallDog extends Dog{
-	eat() {
+	eat(){
 		console.log("Like a dog")
 	}
 }
@@ -44,9 +44,9 @@ function makeThemEat<T extends Dog>(dog:T):void{
 let mammal: Mammal = new Mammal("Mammal");
 let dolly: Dog = new Dog("Dolly");
 let prisca: Mammal = new Dog("Prisca"); 
-let abobination: Dog = new Mammal("abomination"); //-> Wait. WHAT ?!
+let abomination: Dog = new Mammal("abomination"); //-> Wait. WHAT ?!
 
 makeThemEat(mammal);
 makeThemEat(dolly);
 makeThemEat(prisca);
-makeThemEat<Mammal>(abobination);
+makeThemEat<Mammal>(abomination);
