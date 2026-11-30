@@ -1,7 +1,4 @@
-
-
-
-# Angular Design Patterns
+# [FORK OF] Angular Design Patterns
 
 <a href="https://www.packtpub.com/web-development/angular-design-patterns?utm_source=github&utm_medium=repository&utm_campaign=9781786461728"><img src="https://d1ldz4te4covpm.cloudfront.net/sites/default/files/imagecache/ppv4_main_book_cover/9781786461728.png" alt="Angular Design Patterns" height="256px" align="right"></a>
 
