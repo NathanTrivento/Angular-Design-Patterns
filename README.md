@@ -1,5 +1,7 @@
 # [FORK OF] Angular Design Patterns
 
+**Fork notice:** This repository is a fork of the original Angular Design Patterns project and has since diverged from it. Code, dependencies, and instructions may differ from the upstream repository.
+
 <a href="https://www.packtpub.com/web-development/angular-design-patterns?utm_source=github&utm_medium=repository&utm_campaign=9781786461728"><img src="https://d1ldz4te4covpm.cloudfront.net/sites/default/files/imagecache/ppv4_main_book_cover/9781786461728.png" alt="Angular Design Patterns" height="256px" align="right"></a>
 
 This is the code repository for [Angular Design Patterns](https://www.packtpub.com/web-development/angular-design-patterns?utm_source=github&utm_medium=repository&utm_campaign=9781786461728), published by Packt.

@@ -1,5 +1,7 @@
 # Chap2
 
+**Fork notice:** This repository is a fork of the original Angular Design Patterns project and has since diverged from it. Code, dependencies, and instructions may differ from the upstream repository.
+
 This project uses Angular and Angular CLI 22.
 
 ## Development server

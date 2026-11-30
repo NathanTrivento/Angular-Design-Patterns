@@ -1,5 +1,7 @@
 # NgRedux
 
+**Fork notice:** This repository is a fork of the original Angular Design Patterns project and has since diverged from it. Code, dependencies, and instructions may differ from the upstream repository.
+
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 1.6.0.
 
 ## Development server
